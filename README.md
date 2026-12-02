@@ -4,20 +4,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&size=25&duration=2500&pause=900&color=70BCEB&center=true&vCenter=true&width=450&lines=Welcome+to+my+GitHub!;Hello%2C+friend!;Have+a+nice+day!" />
 
- <div align="center">
+  <div align="center">
 
-<pre>
-       .  *       .       *
-    *       /\_/\
-           ( o.o )    +
-      +     > ^ <
-   .       *       .       *
-        .  +   .  +
-</pre>
+<br/>
 
-</div>
+☁️　🐈　☁️
+
+<br/>
 
 ✦　·　✧　·　✦
+
+</div>
 
 ### 💻 Tech Stack
 
