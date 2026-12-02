@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?lines=Hi,%20I'm%20静君猫;Welcome%20to%20my%20profile✨&font=Fira%20Code&center=true&width=400&height=44&color=60A5FA&vCenter=true&size=22">
 
-<!--
-**aslan23312/aslan23312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+<br>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=aslan23312&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=334155" width="47%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aslan23312&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=2563eb&text_color=334155" width="40%"/>
+</p>
+
+<br>
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=aslan23312&theme=flat&no-frame=true&row=1"/>
+</p>
+
