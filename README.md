@@ -7,17 +7,20 @@
 <br/>
 
 ```text
- /\_/\
-( o.o )
- > ^ <
+       .  *       .       *
+    *       /\_/\
+           ( o.o )    +
+      +     > ^ <
+   .       *       .       *
+        .  +   .  +
 ```
+
+✦　·　✧　·　✦
 
 ### 💻 Tech Stack
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,php,git,github,vscode&theme=light" />
 
 <br/><br/>
-
-✦ ───────────── ✦
 
 </div>
